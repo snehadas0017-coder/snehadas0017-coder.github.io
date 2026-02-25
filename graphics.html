@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>graphics</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="graphicstyle.css">
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+	<script src="contact.js"></script>
+</head>
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="70">
+<div class="cursor"></div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark  fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">SNEHA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Moodboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Project</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section d-flex align-items-center text-center">
+        <div id="home-container" class="container" data-aos="fade-up" data-aos-delay="100" >
+            <h1 class="display-3 fw-bold text-white">Leaf & Zen</h1>
+            <h4 class="display-3 text-white">A bond that <span class="typewriter2"></span></h4>
+            <p class="lead text-white-50">A minimalist brand identity crafted for a contemporary matcha brand that blends calm rituals with modern living.</p>
+            <a href="#portfolio" id="button" class="btn btn-outline-light btn-lg mt-3">View My Work</a>
+            
+        </div>
+    </header>
+
+
+
+
+
+<!-- Overview -->
+
+    <section id="about" class="py-5">
+
+        <div class="decorative_image"><img class="shapes" src="media/shape 3.png" alt="Decorative Shape"></div>
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0" id="blue_box">
+                    <img id="overview" src="media/overview 3.jpg" alt="About Me" class="img-fluid rounded shadow" >
+                </div>
+
+        <div class="col-lg-7">
+                    <h2 id="overview-title" class="fw-bold mb-4 align-items-center">Overview</h2>
+                    <h5>Leaf & Zen is a modern matcha brand built around the idea of mindful rituals and intentional living. The identity blends organic softness with contemporary minimalism to create a calm yet premium visual experience.The visual identity balances natural elements with refined minimalism, positioning the brand as both grounded and sophisticated.
+
+This project explores how branding can transform a simple daily beverage into a meaningful, elevated ritual.</h5>
+                    </div>
+                </section>
+
+
+
+<!-- Research & Moodboard -->
+
+
+
+<section id="services" class="py-5 text-center">
+        <div class="container" id="service_box" data-aos="fade-up" data-aos-delay="100" >
+            <h2 class="headline fw-bold mb-5">Research & Moodboard</h2>
+            <p class="lead text-white-50" >The market is divided between heritage-driven brands and highly commercial wellness brands. Leaf & Zen aims to sit in between — modern, minimal, yet grounded in ritual.</p>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+                        <img src="media/mb-1.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+					<img src="media/mb-2.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/mb-3.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/mb-4.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/mb-5.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/mb-6.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/mb-7.jpg" alt="About Me" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/mb-8.jpg" alt="About Me" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/mb-9.jpg" alt="About Me" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+            </div>
+        </div>
+</div>
+
+</section>
+
+
+
+<!-- logo development -->
+
+<section id="services" class="py-5 text-center">
+        <div class="container" id="service_box" data-aos="fade-up" data-aos-delay="100" >
+            <h2 class="headline fw-bold mb-5">Logo Development</h2>
+            <p class="lead text-white-50" >The logo was designed to visually express balance — the harmony between energy and stillness that defines the Leaf & Zen philosophy. Organic curves reflect the natural origin of matcha, while the refined typography introduces a modern, premium feel.
+
+The ampersand acts as a symbolic connector, representing the relationship between “Leaf” (nature) and “Zen” (mindfulness). The final mark was refined for clarity, scalability, and adaptability across both digital and physical applications. </p><br><br>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+                        <img src="media/logo-1.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+					<img src="media/logo-2.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/logo-3.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+                    </div>
+                </div>
+                
+                
+                
+                
+                
+                
+            </div>
+        </div>
+</div>
+
+</section>
+
+<!-- 
+
+<section id="services" class="py-5 text-center">
+        <div class="container" id="service_box" data-aos="fade-up" data-aos-delay="100" >
+            <h2 class="headline fw-bold mb-5">Color Palette</h2>
+            <p class="lead text-white-50" >The color system draws inspiration from natural matcha tones and earthy textures. Soft sage green reflects freshness and calm, while deep forest green adds richness and depth. A warm cream base balances the palette, creating a refined and minimal foundation.
+
+Together, the colors establish a serene yet premium visual identity. </p><br><br>
+           <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+    <div class="col">
+        <div class="card p-4 h-100" id="portfolio">
+            <img src="media/color-1.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+                    </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card p-4 h-100" id="portfolio">
+            <img src="media/color-2.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card p-4 h-100" id="portfolio">
+            <img src="media/color-3.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+                    </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card p-4 h-100" id="portfolio">
+             <img src="media/color-4.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+                    </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card p-4 h-100" id="portfolio">
+            <img src="media/color-5.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+                    </div>
+        </div>
+    </div>
+</div>
+</div>
+
+</section>color palette -->
+
+<section id="services" class="py-5 text-center">
+        <div class="container" id="service_box" data-aos="fade-up" data-aos-delay="100" >
+            <h2 class="headline fw-bold mb-5" id="portfolio">Color Palette</h2>
+            <p class="lead text-white-50" >The color system draws inspiration from natural matcha tones and earthy textures. Soft sage green reflects freshness and calm, while deep forest green adds richness and depth. A warm cream base balances the palette, creating a refined and minimal foundation.
+
+Together, the colors establish a serene yet premium visual identity. </p><br><br>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+                
+    <div class="col">
+        <div class="card p-4 h-100" id="portfolio">
+            <img src="media/color-1.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card p-4 h-100" id="portfolio">
+            <img src="media/color-2.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card p-4 h-100" id="portfolio">
+            <img src="media/color-3.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+            
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card p-4 h-100" id="portfolio">
+                <img src="media/color-4.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card p-4 h-100" id="portfolio">
+            <img src="media/color-5.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+
+        </div>
+    </div>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+<section id="services" class="py-5 text-center">
+        <div class="container" id="service_box" data-aos="fade-up" data-aos-delay="100" >
+            <h2 class="headline fw-bold mb-5">Final Outcome</h2>
+            <p class="lead text-white-50" >Leaf & Zen embodies balance — between energy and stillness, nature and design. The identity transforms a simple beverage into an intentional daily ritual, creating a brand experience rooted in mindfulness and clarity.
+
+Every design element was crafted to feel calm, grounded, and quietly premium.</p>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+                        <img src="media/POSTER.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div id="brochure" class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+					<img src="media/brochure-2.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+                    </div>
+                </div>
+                <div id="banner" class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/banner .jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/flyer.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">	
+                    </div>
+                </div>
+                <div  class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/visiting-card.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div id="hoarding" class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/hoarding.jpg" alt="image" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div id="weblanding" class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/weblanding-page.jpg" alt="About Me" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/gift-card.jpg" alt="About Me" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/invoice.jpg" alt="About Me" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/letterhead.jpg" alt="About Me" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100">
+						<img src="media/packaging.jpg" alt="About Me" class="img-fluid rounded shadow" style="width: auto; height: auto;" onclick="openModal(this.src, this.alt)">
+                    </div>
+                </div>
+            </div>
+        </div>
+</div>
+
+</section>
+
+
+
+
+
+    <footer  autocomplete="on" id="contact" class="py-5 text-black text-center">
+        <div class="container" data-aos="fade-up" data-aos-delay="100" >
+            <h2 class="fw-bold mb-4" id="type">Get In Touch</h2>
+            <p class="mb-5" id="type">Interested in working together? Drop me a line.</p>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form id="contactForm">
+                        <input type="text" id="name"  class="form-control mb-3" placeholder="Your Name">
+                        <input type="email" id="email" class="form-control mb-3" placeholder="Your Email">
+                        <textarea id="yourmessage" class="form-control mb-3" rows="5" placeholder="Your Message"></textarea>
+                        <button class="btn btn-light w-100">Send Message</button>
+						<p id="formStatus"></p>
+                    </form>
+                </div>
+            </div>
+            <div class="mt-5">
+                <a href="https://www.linkedin.com/in/sneha-das-23581433a" target="_blank" rel="noopener noreferrer" class="text-black mx-3"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="text-black mx-3"><i class="fa-brands fa-github "></i></a>
+                <a href="#" class="text-black mx-3"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="text-black mx-3"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+            <p class="mt-4 text-black-50 small">&copy; 2026 Sneha Das. All Rights Reserved.</p>
+        </div>
+        
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+
+    
+
+
+
+
+
+<!-- The Modal -->
+<div id="myModal" class="modal">
+
+  <!-- The Close Button -->
+  <span class="close">&times;</span>
+
+  <!-- Modal Content (The Image) -->
+  <img class="modal-content" id="img01">
+
+  <!-- Modal Caption (Image Text) -->
+  <div id="caption"></div>
+  
+</div>
+
+
+</script>
+
+
+                        
+    
+    
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

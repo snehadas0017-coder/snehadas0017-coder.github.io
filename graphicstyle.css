@@ -1,0 +1,319 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+}
+
+.hero-section {
+    height: 100vh;
+    background:  
+                url('media/GD BG.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Darken background using an overlay so inner content stays bright */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: 1;
+}
+
+#home-container {
+  position: relative;
+  z-index: 2;
+}
+
+
+
+
+.navbar {
+    margin-top: 10px;
+    padding: 15px 0;
+	transition: transform 0.3s ease;
+  background: #0000003b;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    
+}
+
+
+#button{
+    transition: transform 0.3s ease;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+  
+}
+
+#button:hover{
+  background: rgb(255, 255, 255);
+  color: black;
+  font-weight: medium-bold;
+}
+
+.btn {
+    border-radius: 20px;
+    padding: 12px 30px;
+    transition: transform 0.3s ease;
+  background: #2125297a;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    
+}
+
+.btn:hover{
+  background: #333;
+  color: white;
+}
+
+
+
+
+
+#about{
+	background: url('media/texture 2.jpg');
+}	
+
+.box_card{
+  background: url('media/texture 2.jpg');
+}
+
+.shapes {
+  width: 100%;
+  height: auto;
+  bottom: -20px;
+  top: 60px;
+  margin-top: -332px;
+  z-index: 1;
+  position: relative;
+}
+
+
+@media (max-width: 1152px) {
+  .decorative_image {
+    display: none;
+  }
+}
+
+
+
+h5{
+  line-height: 2;
+  text-align: justify;
+  color: #4e362a;
+}
+
+#overview{
+  width: 400px;
+}
+
+#overview-title{
+  color: #376028;
+}
+
+#services{
+    height: auto;
+    background: 
+                url('media/GD BG.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+    overflow: hidden;
+}
+#service_box{
+    margin-top: 50px;
+    z-index: 2;
+}
+
+
+#services::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+   
+}
+
+h2{
+  color: rgb(255, 255, 255);
+}
+
+
+.card {
+    transition: transform 0.3s ease;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+}
+
+/* Ensure cards stack content and keep consistent heights */
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card::before {
+  content: '';
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.8),
+    transparent
+  );
+}
+
+.card::after {
+  content: '';
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.8),
+    transparent,
+    rgba(255, 255, 255, 0.3)
+  );
+}
+    
+
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+section {
+    padding: 80px 0;
+}
+
+/* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+}
+
+/* Modal Content (Image) */
+.modal-content {
+  margin: auto;
+  display: block;
+  width: auto;
+  max-height: 800px;
+  max-width: 60vw;
+}
+
+/* Caption of Modal Image (Image Text) - Same Width as the Image */
+#caption {
+  text-align: center;
+  color: #ccc;
+  padding: 10px 0;
+}
+
+/* Add Animation - Zoom in the Modal */
+.modal-content, #caption {
+  animation-name: zoom;
+  animation-duration: 0.6s;
+}
+
+@keyframes zoom {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+
+/* The Close Button */
+.close {
+  position: absolute;
+  top: 15px;
+  right: 35px;
+  color: #f1f1f1;
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+  color: #bbb;
+  text-decoration: none;
+}
+
+/* 100% Image Width on Smaller Screens */
+@media only screen and (max-width: 700px){
+  .modal-content {
+    width: 100%;
+    max-height: 80vh;
+  }
+}
+
+
+
+  
+.form-control {
+    border-radius: 0;
+    padding: 12px;
+    border-radius: 13px;
+}
+
+#contact{
+   background: url('media/texture 2.jpg'); 
+}
+
+.form-control{
+    transition: transform 0.3s ease;
+  background:#0000001c;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: inset 0px -1px 2px 0px #0b1f2780;
+}
+
+#type{
+    color: rgb(33, 37, 41);
+}
+
+
+
+#brochure, #banner, #hoarding, #weblanding{
+  width: 832px;
+}
+
+
+
+
